@@ -7,7 +7,7 @@ List of [Windows Forms controls](https://learn.microsoft.com/en-us/dotnet/deskto
 | [BindingNavigator](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/bindingnavigator-control-windows-forms) | Not implemented |
 | [Button](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/button-control-windows-forms) | [Button](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/Button.cs) |
 | [CheckBox](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/checkbox-control-windows-forms) | [CheckBox](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/CheckBox.cs) |
-| [CheckedListBox](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/checkedlistbox-control-windows-forms) | None, will likely support check boxes in [ListBox](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/ListBox.cs) |
+| [CheckedListBox](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/checkedlistbox-control-windows-forms) | Not implemented, will likely support check boxes in [ListBox](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/ListBox.cs) |
 | [ComboBox](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/combobox-control-windows-forms) | [ComboBox](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/ComboBox.cs) |
 | [ContextMenuStrip](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/contextmenustrip-control) | [ContextMenu](https://github.com/modern-forms/Modern.Forms/blob/main/src/Modern.Forms/ContextMenu.cs) |
 | [~~DataGrid~~](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/datagrid-control-windows-forms) | Obsoleted by DataGridView control |
